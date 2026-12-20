@@ -3,6 +3,7 @@
   "version": "1.1.1",
   "private": false,
   "description": "An Astro integration for the AT Protocol, implementing OAuth flow and publishing an authenticated client to fetch and mutate records.",
+  "license": "MIT",
   "keywords": [
     "astro",
     "astro-integration",
