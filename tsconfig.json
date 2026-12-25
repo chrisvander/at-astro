@@ -1,6 +1,8 @@
 {
+  "contentMappers": [{ "package": "@astrojs/ts-content-mapper", "extensions": [".astro"] }],
   "compilerOptions": {
     "target": "ES2023",
+    "jsx": "preserve",
     "useDefineForClassFields": true,
     "module": "ESNext",
     "lib": ["ES2023", "DOM", "DOM.Iterable"],

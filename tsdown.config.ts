@@ -6,8 +6,9 @@ export default defineConfig({
     "./src/auth.ts",
     "./src/middleware.ts",
     "./src/pages/**/*",
-    "./src/components/handle-field-element.ts",
+    "./src/components/handle-field-element.mts",
   ],
   copy: [{ from: "src/components/*.astro", to: "dist/components" }],
   deps: { neverBundle: ["at-astro:config"] },
+  dts: { generator: "tsgo", tsgo: { runExternalCode: true } },
 })

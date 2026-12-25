@@ -3,7 +3,6 @@
   "version": "1.1.1",
   "private": false,
   "description": "An Astro integration for the AT Protocol, implementing OAuth flow and publishing an authenticated client to fetch and mutate records.",
-  "license": "MIT",
   "keywords": [
     "astro",
     "astro-integration",
@@ -12,6 +11,7 @@
     "withastro"
   ],
   "homepage": "https://github.com/chrisvander/at-astro",
+  "license": "MIT",
   "repository": "git+https://github.com/chrisvander/at-astro.git",
   "type": "module",
   "module": "dist/index.mjs",
@@ -44,7 +44,7 @@
   },
   "scripts": {
     "build": "tsdown",
-    "check": "tsc",
+    "check": "tsc --noEmit --runExternalCode",
     "test": "bun test",
     "fmt": "oxfmt",
     "fmt:check": "oxfmt --check",
@@ -56,12 +56,13 @@
     "@atproto/oauth-client": "^0.8.3"
   },
   "devDependencies": {
+    "@astrojs/ts-content-mapper": "0.2.1",
     "@types/bun": "^1.4.0",
     "oxfmt": "^0.64.0",
     "oxlint": "^1.79.0",
     "oxlint-tsgolint": "^7.0.2001",
-    "tsdown": "^0.22.14",
-    "typescript": "^7.0.2"
+    "tsdown": "0.23.12",
+    "typescript": "7.1.2"
   },
   "peerDependencies": {
     "@atproto/lex": "^0.3.6",
